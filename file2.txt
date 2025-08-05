@@ -1,1 +1,10 @@
+<<<<<<< HEAD
 1st branch update
+=======
+<<<<<<< HEAD
+updated file2
+master update
+=======
+1st branch update
+>>>>>>> first
+>>>>>>> third

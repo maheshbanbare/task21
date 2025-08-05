@@ -1,2 +1,9 @@
+<<<<<<< HEAD
+updated file4
+=======
 file4
 1st branch update
+<<<<<<< HEAD
+=======
+>>>>>>> first
+>>>>>>> third
